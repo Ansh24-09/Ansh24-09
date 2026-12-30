@@ -11,39 +11,47 @@ I study computer science and AI at Graphic Era in Dehradun. I'm looking for a **
 
 ## Can a small model beat the default rule?
 
-<a href="https://github.com/Ansh24-09/predserve"><picture>
+<a href="https://github.com/Ansh24-09/predserve">
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/predserve-phone-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/predserve-still.svg">
   <source media="(max-width: 640px)" srcset="assets/predserve-phone.svg">
   <img src="assets/predserve.svg" width="100%" alt="predserve: an LLM server that predicts how long each answer will be and runs the shortest first. 11% more requests served with P99 time to first token under 2 seconds than vLLM's default first come, first served, on a simulated GPU.">
-</picture></a>
+</picture>
+</a>
 
 [Code](https://github.com/Ansh24-09/predserve) &nbsp;·&nbsp; [How it works](https://shivansh-portfolio-nu-woad.vercel.app/work/predserve) &nbsp;·&nbsp; [Interactive results](https://huggingface.co/spaces/shivansh2409/predserve)
 
-<a href="https://github.com/Ansh24-09/fraud-scoring-gateway"><picture>
+<a href="https://github.com/Ansh24-09/fraud-scoring-gateway">
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/fraud-gateway-phone-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/fraud-gateway-still.svg">
   <source media="(max-width: 640px)" srcset="assets/fraud-gateway-phone.svg">
   <img src="assets/fraud-gateway.svg" width="100%" alt="Fraud Gateway: payment checks that keep answering when the model is slow or down. Catches 86.7% of fraud, against 38.9% for rules at the same false-positive rate, on synthetic data.">
-</picture></a>
+</picture>
+</a>
 
 [Code](https://github.com/Ansh24-09/fraud-scoring-gateway) &nbsp;·&nbsp; [How it works](https://shivansh-portfolio-nu-woad.vercel.app/work/fraud-scoring-gateway)
 
-<a href="https://github.com/Ansh24-09/sql-regression-detector"><picture>
+<a href="https://github.com/Ansh24-09/sql-regression-detector">
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/sql-regression-phone-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/sql-regression-still.svg">
   <source media="(max-width: 640px)" srcset="assets/sql-regression-phone.svg">
   <img src="assets/sql-regression.svg" width="100%" alt="SQL Regression Detector: a GitHub Action for Postgres that predicts which queries a migration will slow down. Catches 86 to 89% of injected slowdowns, against 67 to 72% for Postgres's own cost estimate.">
-</picture></a>
+</picture>
+</a>
 
 [Code](https://github.com/Ansh24-09/sql-regression-detector) &nbsp;·&nbsp; [How it works](https://shivansh-portfolio-nu-woad.vercel.app/work/sql-regression-detector)
 
-<a href="https://github.com/Ansh24-09/learned-cache-sim"><picture>
+<a href="https://github.com/Ansh24-09/learned-cache-sim">
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/learned-cache-phone-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/learned-cache-still.svg">
   <source media="(max-width: 640px)" srcset="assets/learned-cache-phone.svg">
   <img src="assets/learned-cache.svg" width="100%" alt="Learned Cache: a C++ simulator that asks whether a model can beat LRU at choosing what to evict. It won 9 of 15 test setups against the best classical policy, lost the other six, and is slower.">
-</picture></a>
+</picture>
+</a>
 
 [Code](https://github.com/Ansh24-09/learned-cache-sim) &nbsp;·&nbsp; [How it works](https://shivansh-portfolio-nu-woad.vercel.app/work/learned-cache-sim)
 
