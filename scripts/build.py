@@ -71,7 +71,7 @@ def hero(m):
     p = Panel(W, H, "Shivansh Tripathi")
     p.css.append(f'''.glow{{animation:gl 16s ease-in-out infinite}}
 @keyframes gl{{0%,100%{{transform:translateX({-W*.3:.0f}px)}}50%{{transform:translateX({W*.3:.0f}px)}}}}
-.l{{animation:wd 1.5s {EASE} backwards}}@keyframes wd{{0%{{font-stretch:50%}}45%{{font-stretch:135%}}}}''')
+.l{{animation:wd 1.5s {EASE} backwards}}@keyframes wd{{0%{{font-stretch:50%}}45%{{font-stretch:92%}}}}''')
     p.add(f'<ellipse class="glow" cx="{W/2}" cy="{H}" rx="{W*.62}" ry="{H*.6}" fill="url(#g)"/>')
     words = ["Shivansh", "Tripathi"]
     p.chars["d"] |= set("Shivansh Tripathi")
